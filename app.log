@@ -1,0 +1,80 @@
+INFO:     Started server process [2067]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     130.176.184.108:0 - "POST /api/v1/employee HTTP/1.0" 200 OK
+INFO:     130.176.184.108:0 - "POST /api/v1/employee HTTP/1.0" 200 OK
+INFO:     130.176.184.108:0 - "POST /api/v1/employee HTTP/1.0" 200 OK
+INFO:     130.176.184.108:0 - "POST /api/v1/employee HTTP/1.0" 200 OK
+INFO:     130.176.184.108:0 - "GET /api/v1/employees HTTP/1.0" 200 OK
+INFO:     130.176.184.108:0 - "POST /api/v1/employee HTTP/1.0" 200 OK
+INFO:     130.176.184.108:0 - "POST /api/v1/employee HTTP/1.0" 200 OK
+INFO:     130.176.184.108:0 - "GET /api/v1/employees HTTP/1.0" 200 OK
+INFO:     157.49.107.114:0 - "GET /api/v1/users HTTP/1.0" 200 OK
+INFO:     107.174.251.108:0 - "POST /hello.world?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "POST /?%ADd+allow_url_include%3d1+%ADd+auto_prepend_file%3dphp://input HTTP/1.0" 405 Method Not Allowed
+INFO:     107.174.251.108:0 - "GET /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /vendor/phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /vendor/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /vendor/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /vendor/phpunit/phpunit/LICENSE/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /vendor/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /lib/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /lib/phpunit/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /lib/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /lib/phpunit/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /lib/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /laravel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /www/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /ws/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /yii/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /zend/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /ws/ec/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /V2/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /tests/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /test/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /testing/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /api/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /demo/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /cms/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /crm/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /admin/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /backup/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /blog/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /workspace/drupal/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /panel/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /public/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /apps/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /app/vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /index.php?s=/index/\think\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /public/index.php?s=/index/\think\app/invokefunction&function=call_user_func_array&vars[0]=md5&vars[1][]=Hello HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /index.php?lang=../../../../../../../../usr/local/lib/php/pearcmd&+config-create+/&/<?echo(md5("hi"));?>+/tmp/index1.php HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /index.php?lang=../../../../../../../../tmp/index1 HTTP/1.0" 404 Not Found
+INFO:     107.174.251.108:0 - "GET /containers/json HTTP/1.0" 404 Not Found
+INFO:     127.0.0.1:0 - "POST /api/v1/employee HTTP/1.0" 200 OK
+INFO:     62.210.142.168:0 - "GET / HTTP/1.0" 200 OK
+INFO:     62.210.142.168:0 - "GET / HTTP/1.0" 200 OK
+INFO:     62.210.142.168:0 - "GET / HTTP/1.0" 200 OK
+INFO:     62.210.142.168:0 - "GET /manage/account/login HTTP/1.0" 404 Not Found
+INFO:     62.210.142.168:0 - "GET /admin/index.html HTTP/1.0" 404 Not Found
+INFO:     62.210.142.168:0 - "GET /index.html HTTP/1.0" 404 Not Found
+INFO:     62.210.142.168:0 - "GET /%2BCSCOE%2B/logon.html HTTP/1.0" 404 Not Found
+INFO:     62.210.142.168:0 - "GET /cgi-bin/login.cgi HTTP/1.0" 404 Not Found
+INFO:     62.210.142.168:0 - "GET /login.htm HTTP/1.0" 404 Not Found
+INFO:     62.210.142.168:0 - "GET /login.html HTTP/1.0" 404 Not Found
+INFO:     62.210.142.168:0 - "GET /login.jsp HTTP/1.0" 404 Not Found
+INFO:     62.210.142.168:0 - "GET /login HTTP/1.0" 404 Not Found
+INFO:     62.210.142.168:0 - "GET /doc/index.html HTTP/1.0" 404 Not Found
+INFO:     62.210.142.168:0 - "GET /remote/login HTTP/1.0" 404 Not Found
+INFO:     62.210.142.168:0 - "GET /admin/login.asp HTTP/1.0" 404 Not Found
+INFO:     62.210.142.168:0 - "GET /web/ HTTP/1.0" 404 Not Found
+INFO:     62.210.142.168:0 - "GET /webpages/login.html HTTP/1.0" 404 Not Found
+INFO:     62.210.142.168:0 - "GET /favicon.ico HTTP/1.0" 404 Not Found
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [2067]
